@@ -31,6 +31,7 @@ const RAW_RUNTIME_STATE =
           ["@eslint/js", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:10.0.1"],\
           ["@types/react", "npm:19.2.14"],\
           ["@types/react-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:19.2.3"],\
+          ["@types/react-router-dom", "npm:5.3.3"],\
           ["@typescript-eslint/eslint-plugin", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:8.59.3"],\
           ["@typescript-eslint/parser", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:8.59.3"],\
           ["@vitejs/plugin-react", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:5.2.0"],\
@@ -40,6 +41,7 @@ const RAW_RUNTIME_STATE =
           ["globals", "npm:16.5.0"],\
           ["react", "npm:19.2.6"],\
           ["react-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:19.2.6"],\
+          ["react-router-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:6.4.1"],\
           ["rotas-ex1", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.8.3#optional!builtin<compat/typescript>::version=5.8.3&hash=5786d5"],\
           ["typescript-eslint", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:8.59.3"],\
@@ -758,6 +760,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@remix-run/router", [\
+      ["npm:1.0.1", {\
+        "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/@remix-run-router-npm-1.0.1-b1aafc009e-10c0.zip/node_modules/@remix-run/router/",\
+        "packageDependencies": [\
+          ["@remix-run/router", "npm:1.0.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@rolldown/pluginutils", [\
       ["npm:1.0.0-rc.3", {\
         "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/@rolldown-pluginutils-npm-1.0.0-rc.3-790b1e278c-10c0.zip/node_modules/@rolldown/pluginutils/",\
@@ -1062,6 +1073,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@types/history", [\
+      ["npm:4.7.11", {\
+        "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/@types-history-npm-4.7.11-fe05d7b2e1-10c0.zip/node_modules/@types/history/",\
+        "packageDependencies": [\
+          ["@types/history", "npm:4.7.11"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@types/json-schema", [\
       ["npm:7.0.15", {\
         "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/@types-json-schema-npm-7.0.15-fd16381786-10c0.zip/node_modules/@types/json-schema/",\
@@ -1097,6 +1117,29 @@ const RAW_RUNTIME_STATE =
         ],\
         "packagePeers": [\
           "@types/react"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@types/react-router", [\
+      ["npm:5.1.20", {\
+        "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/@types-react-router-npm-5.1.20-620ccce99a-10c0.zip/node_modules/@types/react-router/",\
+        "packageDependencies": [\
+          ["@types/history", "npm:4.7.11"],\
+          ["@types/react", "npm:19.2.14"],\
+          ["@types/react-router", "npm:5.1.20"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@types/react-router-dom", [\
+      ["npm:5.3.3", {\
+        "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/@types-react-router-dom-npm-5.3.3-9f687b5b3a-10c0.zip/node_modules/@types/react-router-dom/",\
+        "packageDependencies": [\
+          ["@types/history", "npm:4.7.11"],\
+          ["@types/react", "npm:19.2.14"],\
+          ["@types/react-router", "npm:5.1.20"],\
+          ["@types/react-router-dom", "npm:5.3.3"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2335,6 +2378,57 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["react-router", [\
+      ["npm:6.4.1", {\
+        "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/react-router-npm-6.4.1-4634f3e0da-10c0.zip/node_modules/react-router/",\
+        "packageDependencies": [\
+          ["react-router", "npm:6.4.1"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:1c6147c481c67b270c9ebc69bbe78800c1d57cf734481a83cdca8b26f5c2ac98c20ee22ead7006c82f8e934a52d32d6537582c10fe9308b465f5020d49713741#npm:6.4.1", {\
+        "packageLocation": "./.yarn/__virtual__/react-router-virtual-3913f8e33b/9/Users/User/AppData/Local/Yarn/Berry/cache/react-router-npm-6.4.1-4634f3e0da-10c0.zip/node_modules/react-router/",\
+        "packageDependencies": [\
+          ["@remix-run/router", "npm:1.0.1"],\
+          ["@types/react", "npm:19.2.14"],\
+          ["react", "npm:19.2.6"],\
+          ["react-router", "virtual:1c6147c481c67b270c9ebc69bbe78800c1d57cf734481a83cdca8b26f5c2ac98c20ee22ead7006c82f8e934a52d32d6537582c10fe9308b465f5020d49713741#npm:6.4.1"]\
+        ],\
+        "packagePeers": [\
+          "@types/react",\
+          "react"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["react-router-dom", [\
+      ["npm:6.4.1", {\
+        "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/react-router-dom-npm-6.4.1-0c80b57ff2-10c0.zip/node_modules/react-router-dom/",\
+        "packageDependencies": [\
+          ["react-router-dom", "npm:6.4.1"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:6.4.1", {\
+        "packageLocation": "./.yarn/__virtual__/react-router-dom-virtual-1c6147c481/9/Users/User/AppData/Local/Yarn/Berry/cache/react-router-dom-npm-6.4.1-0c80b57ff2-10c0.zip/node_modules/react-router-dom/",\
+        "packageDependencies": [\
+          ["@remix-run/router", "npm:1.0.1"],\
+          ["@types/react", "npm:19.2.14"],\
+          ["@types/react-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:19.2.3"],\
+          ["react", "npm:19.2.6"],\
+          ["react-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:19.2.6"],\
+          ["react-router", "virtual:1c6147c481c67b270c9ebc69bbe78800c1d57cf734481a83cdca8b26f5c2ac98c20ee22ead7006c82f8e934a52d32d6537582c10fe9308b465f5020d49713741#npm:6.4.1"],\
+          ["react-router-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:6.4.1"]\
+        ],\
+        "packagePeers": [\
+          "@types/react-dom",\
+          "@types/react",\
+          "react-dom",\
+          "react"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["rollup", [\
       ["npm:4.60.3", {\
         "packageLocation": "../../../../../../../../Users/User/AppData/Local/Yarn/Berry/cache/rollup-npm-4.60.3-d216502d5d-10c0.zip/node_modules/rollup/",\
@@ -2378,6 +2472,7 @@ const RAW_RUNTIME_STATE =
           ["@eslint/js", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:10.0.1"],\
           ["@types/react", "npm:19.2.14"],\
           ["@types/react-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:19.2.3"],\
+          ["@types/react-router-dom", "npm:5.3.3"],\
           ["@typescript-eslint/eslint-plugin", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:8.59.3"],\
           ["@typescript-eslint/parser", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:8.59.3"],\
           ["@vitejs/plugin-react", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:5.2.0"],\
@@ -2387,6 +2482,7 @@ const RAW_RUNTIME_STATE =
           ["globals", "npm:16.5.0"],\
           ["react", "npm:19.2.6"],\
           ["react-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:19.2.6"],\
+          ["react-router-dom", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:6.4.1"],\
           ["rotas-ex1", "workspace:."],\
           ["typescript", "patch:typescript@npm%3A5.8.3#optional!builtin<compat/typescript>::version=5.8.3&hash=5786d5"],\
           ["typescript-eslint", "virtual:7a29aa87e666be1e728b0d97e56adb322d418ff00190ac5d5a7e18534e3a116f62eb6d51526c132a0b2f229176235dd6a7c72d606b8bb76ac7edc90f07ee0ba3#npm:8.59.3"],\
